@@ -1,4 +1,4 @@
-# Hi, I’m Razzelle Ann Boreros
+# Hi, I’m Razz
 
 I’m an Aerospace Engineering graduate and FTW Foundation Data Engineering Scholar. I build data pipelines using SQL and Python in Databricks, with a focus on cleaning source data, designing data models, and creating dashboards people use for reporting and analysis.
 
